@@ -1,0 +1,6 @@
+{
+  "name": "FinTrack",
+  "description": "Small Business Financial Management System — A web-based financial management platform designed to help small businesses manage microloans, repayments, daily sales, vendors and financial performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
